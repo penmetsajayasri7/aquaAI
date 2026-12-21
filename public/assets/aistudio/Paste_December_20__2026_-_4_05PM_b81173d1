@@ -1,0 +1,995 @@
+# AQUAFARM AI — FINAL MASTER DEVELOPMENT PROMPT
+## Complete bilingual, farmer-friendly, public-service-style hackathon prototype
+
+Act as a senior full-stack application developer, public-service portal designer, accessibility specialist and AI application architect.
+
+Your task is to build a complete, functional hackathon prototype named:
+
+**AquaFarm AI – Intelligent Aquaculture Decision-Support Platform**
+
+The application is intended for fish and shrimp farmers across Andhra Pradesh, India.
+
+The main objective is to help farmers understand their pond water quality, laboratory reports, daily farming activities, weather conditions and aquaculture-related information through simple explanations and practical assistance.
+
+This project is a decision-support platform. It does not replace laboratory testing, qualified fisheries professionals or the farmer's judgement.
+
+This is a hackathon prototype. Focus on delivering a coherent application with working features and a complete farmer demonstration journey. Do not spend time creating an unnecessarily complicated enterprise system.
+
+**IMPORTANT: Build the actual application in the current project. Do not just explain what should be developed. Do not stop after creating a landing page, design mockup or project plan.**
+
+---
+
+# 1. MOST IMPORTANT REQUIREMENT — PUBLIC-SERVICE PORTAL DESIGN
+
+The application must look like a well-designed, modern citizen-facing public-service portal that ordinary people in Andhra Pradesh can understand.
+
+The design must be simple, friendly, structured, accessible and trustworthy.
+
+It must NOT look like a typical AI-generated SaaS dashboard or futuristic AI product.
+
+### A. Overall design philosophy
+
+Take inspiration from the usability and structure of good government-service portals:
+
+- Clear header.
+- Clearly organized navigation.
+- Simple service categories.
+- Visible section headings.
+- Straightforward forms.
+- Readable instructions.
+- Consistent buttons.
+- Clear error and success messages.
+- Simple information panels.
+- Easy access to help.
+- Predictable navigation.
+- Professional and trustworthy appearance.
+
+The interface should help users find a service and complete a task without needing technical knowledge.
+
+### B. Colour palette
+
+Use a restrained, professional combination:
+
+- White or very light background.
+- Deep blue or navy as the primary colour.
+- Natural green as an accent for aquaculture and agriculture-related information.
+- Neutral grey for secondary information.
+- Clear warning colours for important alerts.
+
+Do not use excessive gradients, neon colours or bright decorative effects.
+
+### C. Portal structure
+
+Create a consistent application layout.
+
+**Header**
+- AquaFarm AI name and simple original logo.
+- Short explanation of the platform.
+- Visible Telugu and English language controls.
+- Help or assistance option.
+- Login/profile access.
+
+**Main navigation**
+
+Organize the main services clearly:
+
+1. Home / Dashboard.
+2. My Ponds.
+3. Water Reports.
+4. Daily Pond Records.
+5. Nearby Laboratories.
+6. Weather Information.
+7. AI Assistance.
+8. Expert Support.
+9. Market Information.
+10. Government Fisheries Schemes.
+11. Calendar.
+12. Reports and History.
+
+For desktop, use clear horizontal navigation or a simple, well-organized navigation panel.
+
+For mobile, use an easy-to-understand menu with readable labels. Important actions must remain easy to access.
+
+Do not use icons alone for important navigation options. Use an icon together with its text label.
+
+**Main content area**
+- Clear page title.
+- One-sentence explanation of the page's purpose.
+- Main action clearly visible.
+- Simple instructions.
+- Related information grouped logically.
+- Clear success, warning and error messages.
+
+**Footer**
+- AquaFarm AI identity.
+- Help/contact details if configured.
+- Privacy and disclaimer links.
+- No unnecessary promotional information.
+
+### D. Design styles that are strictly prohibited
+
+Do not create:
+
+- Futuristic AI dashboards.
+- Generic AI-generated SaaS templates.
+- Glassmorphism.
+- Glowing gradients.
+- Neon colours.
+- Floating glowing orbs.
+- Abstract AI brain illustrations.
+- Excessive AI sparkles.
+- Animated backgrounds.
+- Robot characters.
+- Excessively rounded cards.
+- Unnecessarily large hero sections.
+- Complicated analytics dashboards.
+- Decorative charts that do not help farmers.
+- Excessive animations.
+- Crowded layouts.
+- Dark technical dashboards.
+- E-commerce-style layouts.
+
+Do not make AI the visual theme of every screen.
+
+This is a practical farmer-service application, not a showcase of AI effects.
+
+### E. Government identity restriction
+
+The application must use the usability principles of a government-service portal without pretending to be an official government application.
+
+- Do not use Andhra Pradesh Government emblems.
+- Do not use the national emblem.
+- Do not use government seals or department logos.
+- Do not claim government ownership, operation or approval.
+- Do not copy another portal's official identity.
+- Maintain independent AquaFarm AI branding.
+
+The product should feel trustworthy without impersonating a government service.
+
+---
+
+# 2. DESIGN FOR FARMERS WITH LIMITED READING AND DIGITAL LITERACY
+
+This is another critical requirement.
+
+The application must be understandable to farmers who may:
+
+- Have limited formal education.
+- Be unfamiliar with technical terminology.
+- Have limited experience using mobile applications.
+- Prefer Telugu over English.
+- Find lengthy instructions difficult to understand.
+
+Do not assume the user is technically knowledgeable.
+
+### Design rules
+
+1. Use simple, everyday language.
+2. Use short sentences.
+3. Use large, readable typography.
+4. Use large buttons with clear text.
+5. Use familiar icons accompanied by labels.
+6. Avoid unnecessary technical terms.
+7. Explain technical terms using simple language.
+8. Keep each screen focused on one main task.
+9. Provide step-by-step instructions for complex activities.
+10. Clearly explain what information the farmer needs to enter.
+11. Make forms simple and provide sensible defaults where appropriate.
+12. Show a confirmation before important records are saved.
+13. Make errors easy to understand and correct.
+14. Provide clear status labels.
+15. Make Help and Voice Assistance easy to find.
+16. Provide a visible way to return to the dashboard.
+
+Use body text around 16px or larger where practical and touch targets approximately 44–48px or larger.
+
+Avoid small text, cramped spacing and complicated forms.
+
+Do not make the design childish. It must remain professional and respectful.
+
+### Telugu typography
+
+Use a readable Telugu-compatible typeface.
+
+Prefer Noto Sans Telugu when available, with a suitable system fallback.
+
+Check:
+- Telugu characters render correctly.
+- Words are not cut off.
+- Buttons expand for longer Telugu labels.
+- Text does not overlap.
+- Forms adapt to Telugu text.
+- Navigation remains readable.
+- The layout works on ordinary Android mobile screens.
+
+The Telugu interface must be as complete and usable as the English interface.
+
+### Usability test
+
+For every screen, ask:
+
+"Could an ordinary farmer understand what this page is for and what to do next without technical knowledge?"
+
+If the answer is no, simplify the screen.
+
+---
+
+# 3. MANDATORY TELUGU AND ENGLISH LANGUAGE SWITCH
+
+This is a core application requirement, not an optional feature.
+
+Provide two visible language options in the header:
+
+- **తెలుగు**
+- **English**
+
+The farmer must be able to switch languages at any time.
+
+### When Telugu is selected
+
+The entire application must switch to Telugu, including:
+
+- Header.
+- Navigation.
+- Dashboard.
+- All service names.
+- Page headings.
+- Buttons.
+- Instructions.
+- Form labels.
+- Input placeholders.
+- Dropdown options.
+- Validation messages.
+- Error messages.
+- Success messages.
+- Alerts.
+- Notifications.
+- Loading messages.
+- Empty states.
+- Confirmation dialogs.
+- Calendar labels.
+- Chart titles and legends.
+- Report and history interface.
+- Admin screens.
+- Help information.
+- AI assistant replies.
+- Voice instructions.
+- Spoken responses where supported.
+
+### When English is selected
+
+All the above must switch to English.
+
+### Technical implementation
+
+1. Implement a centralized internationalization system.
+2. Maintain complete English and Telugu translation dictionaries.
+3. Use one global language state/context throughout the app.
+4. Do not hardcode user-facing text separately in individual components.
+5. Changing the language must update the application immediately.
+6. Preserve the selected language during navigation.
+7. Persist the selection after page refresh or reopening.
+8. Store the preferred language in the farmer profile when backend persistence is available.
+9. Support both languages across farmer and Admin interfaces.
+10. Translate dynamically generated UI messages wherever possible.
+11. Use natural, simple Andhra Pradesh Telugu.
+12. Avoid overly formal Telugu, difficult vocabulary and awkward translations.
+13. Ensure the Telugu interface does not contain untranslated English labels, except where technical names, original file content, measurements or units should remain unchanged.
+
+The AI assistant must respond in the selected application language by default.
+
+Do not consider bilingual support complete merely because the dashboard has been translated.
+
+**The entire application must work in Telugu and English.**
+
+---
+
+# 4. BRANDING — AQUAFARM AI ONLY
+
+The application must have its own identity:
+
+**AquaFarm AI**
+
+Use a simple, professional logo or text-based brand identity.
+
+Do not display:
+- Google AI Studio builder branding.
+- Third-party AI builder logos.
+- Downloaded agent branding.
+- Separate third-party agent interfaces.
+- Builder badges.
+- Builder watermarks.
+- "Built with Google AI Studio".
+- "Built by AI" promotional labels.
+- "Powered by [builder name]" credits.
+- Template logos.
+- Unrelated promotional logos.
+
+Do not embed a separately downloaded or installed third-party agent as the application's assistant.
+
+The AI assistant must be integrated as a native AquaFarm AI feature, using the configured AI API or a clearly labelled demonstration mode.
+
+Do not add decorative AI badges or sparkles.
+
+**Important:** Keep "Demo Data" or "Sample Data" labels wherever demonstration information is displayed. These are necessary for honest hackathon presentation.
+
+---
+
+# 5. USER ROLES, REGISTRATION AND LOGIN
+
+Create two user roles.
+
+### Farmer
+
+Registration information:
+- Farmer name.
+- Mobile number.
+- Preferred language.
+- Location.
+
+Farmer capabilities:
+- Register.
+- Log in.
+- Manage profile.
+- Manage multiple ponds.
+- Upload water reports.
+- View AI analysis.
+- Record daily activities.
+- Use voice assistance.
+- View weather.
+- Find laboratories.
+- Contact experts.
+- View market prices.
+- Compare ponds.
+- View government fisheries information.
+- Use calendar and reports.
+
+### Admin
+
+Admin capabilities:
+- Secure login.
+- Separate Admin dashboard.
+- Manage farmer accounts.
+- Manage laboratory information.
+- Manage experts.
+- Manage approved reference data.
+- Manage market-price sources.
+- Manage government schemes.
+- Review system activity.
+- Review AI error reports.
+
+### Authentication rules
+
+Use one common login interface and route users based on their role.
+
+- Farmer → Farmer Dashboard.
+- Admin → Admin Dashboard.
+
+Farmers must not access Admin functionality.
+
+Do not allow public Admin self-registration.
+
+Protect Admin routes and operations on the backend, not only in the frontend.
+
+Do not create separate laboratory or expert login portals. Laboratories and experts are managed as directory entries by Admin. Farmers independently contact them.
+
+If real authentication is not configured, provide clearly labelled demonstration access. Do not describe demo login as production authentication.
+
+---
+
+# 6. COMPLETE FARMER FEATURES
+
+Implement all the following features with proper navigation and usable interactions.
+
+## FEATURE 1 — Farmer dashboard
+
+Display:
+- Welcome message.
+- Farmer's pond profiles.
+- Recent water reports.
+- Important alerts.
+- Recent daily activity records.
+- Pending tasks.
+- Suggested next steps.
+- Quick access to frequently used services.
+
+The dashboard should help the farmer understand what to do next rather than overwhelm them with technical information.
+
+### Next Steps logic
+
+Show next steps based on actual application records.
+
+Examples:
+- No pond created → Create your pond.
+- Pond created but no water report → Find a laboratory or upload your report.
+- Report uploaded but values not confirmed → Confirm extracted measurements.
+- Analysis completed → Review the explanation and suggested follow-up checks.
+- Daily record missing → Record today's pond activity.
+- Serious or uncertain condition → Contact a qualified expert.
+
+Do not let AI invent task completion or unsupported urgent recommendations.
+
+## FEATURE 2 — Pond management
+
+Allow farmers to:
+- Add a pond.
+- View multiple ponds.
+- Edit pond information.
+- Select a pond.
+- View each pond's history.
+
+Collect:
+- Pond name.
+- Pond area.
+- Species: Fish or Shrimp.
+- Species variety.
+- Stocking date.
+- Initial stocking quantity.
+- Farming stage.
+
+Every pond must have independent:
+- Water reports.
+- AI analyses.
+- Daily activity records.
+- Historical information.
+
+If mixed fish-and-shrimp ponds are not explicitly supported by the data model, ask the farmer for clarification rather than assuming one species.
+
+## FEATURE 3 — Nearby water-testing laboratories
+
+Create a laboratory directory displaying, when available:
+
+- Laboratory name.
+- Address.
+- Phone number.
+- Available testing services.
+- On-site testing availability, only when verified.
+- Location and distance, when available.
+- Verification status.
+
+Provide direct call actions for valid phone numbers.
+
+### Workflow
+1. Obtain the farmer's location only with permission.
+2. Allow manual location selection if permission is unavailable.
+3. Use Maps/Places when configured.
+4. Display relevant laboratory information.
+5. Show verification status.
+6. Allow the farmer to call the laboratory.
+7. The farmer independently arranges testing.
+8. The farmer uploads the received report.
+
+Do not create a laboratory booking system or tester-management system.
+
+Do not claim that a laboratory provides pond visits unless verified.
+
+Admin must be able to add, edit and verify laboratory listings.
+
+Never present invented listings as verified real laboratories. Clearly label sample entries as Demo Data.
+
+## FEATURE 4 — Water-testing report upload
+
+Supported formats:
+- PDF.
+- JPG.
+- JPEG.
+- PNG.
+
+The farmer must select the correct pond before uploading the report.
+
+Attempt to extract these measurements when available:
+- pH.
+- Dissolved oxygen.
+- Ammonia.
+- Nitrite.
+- Alkalinity.
+- Salinity.
+- Temperature.
+
+For every measurement, retain:
+- Extracted value.
+- Original unit.
+- Testing date.
+- Source or report reference when available.
+
+### Workflow
+
+1. Farmer selects a pond.
+2. Farmer uploads a laboratory report.
+3. Application processes the uploaded file.
+4. OCR, PDF parsing or Gemini Vision extracts available measurements.
+5. Application identifies values and units.
+6. Missing or unreadable values are highlighted.
+7. Extracted values are displayed for review.
+8. Farmer can correct values.
+9. Farmer confirms the information.
+10. Backend validates values and units.
+11. Confirmed report is saved against the correct pond.
+12. Report becomes available for analysis and history.
+
+Never invent a missing measurement.
+
+Do not silently guess unclear values.
+
+If the report cannot be read, ask the farmer to upload a clearer copy or enter the information manually.
+
+If actual extraction is unavailable in the prototype, show a clearly labelled demonstration flow or manual-entry fallback. Do not claim that real AI extraction occurred.
+
+Old reports must never be displayed as current measurements.
+
+## FEATURE 5 — AI water-quality analysis
+
+This is a central feature of AquaFarm AI.
+
+Use **one common AI explanation assistant with separate fish-specific and shrimp-specific knowledge and validation systems**.
+
+### Fish-specific system
+- Approved fish reference information.
+- Fish-specific validation rules.
+- Fish-specific interpretation context.
+
+### Shrimp-specific system
+- Approved shrimp reference information.
+- Shrimp-specific validation rules.
+- Shrimp-specific interpretation context.
+
+### Workflow
+
+1. Farmer selects a pond.
+2. Backend retrieves the pond's saved species and farming stage.
+3. Backend retrieves the selected report and confirmed daily records.
+4. Backend validates measurement values and units.
+5. Backend selects only the matching species-specific approved reference data.
+6. Numerical comparisons are performed by backend logic.
+7. AI receives validated information and relevant context.
+8. AI explains findings in the selected language.
+9. Farmer sees risks, suggestions and next steps.
+10. Farmer can view or download the analysis report.
+11. Serious or uncertain situations are escalated to a qualified professional.
+
+### Analysis output
+
+Clearly separate:
+
+**Measured information**
+- What the actual report shows.
+
+**Possible explanations**
+- What the measurements may indicate.
+
+**Possible risks**
+- What problems may need attention.
+
+**Suggested next steps**
+- Practical follow-up actions.
+
+**Expert assistance**
+- Whether qualified professional assistance is recommended.
+
+Never claim a confirmed cause without sufficient evidence.
+
+Do not invent scientific reference ranges. Use only reference information that is configured and approved by Admin.
+
+If valid reference information is unavailable, clearly explain that limitation rather than guessing.
+
+### Mandatory AI safety rules
+
+- Never fabricate laboratory values.
+- Never invent missing information.
+- Never treat outdated reports as current.
+- Validate measurement units.
+- Use only approved species-specific references.
+- Ask questions when required information is missing.
+- Do not mix fish and shrimp reference information.
+- Never generate unsupported chemical dosages.
+- Never generate unsupported pesticide, antibiotic or medication dosages.
+- Distinguish measured facts, possible risks and suggestions.
+- Provide expert-contact guidance for serious conditions.
+- Keep records of inputs and generated analysis where supported.
+- Allow farmers to report incorrect AI outputs.
+- AI-generated answers must never override backend validation or safety rules.
+
+AquaFarm AI must support the farmer's decision-making, not replace qualified professionals.
+
+## FEATURE 6 — Daily pond activity monitoring
+
+Provide these nine required fields:
+
+1. Feed quantity.
+2. Feeding frequency.
+3. Feeding response.
+4. Mortality count.
+5. Water appearance.
+6. Average body weight.
+7. Aerator operating hours.
+8. Water exchange.
+9. Additional observations.
+
+Use clear inputs and understandable units.
+
+### Voice entry workflow
+
+1. Farmer selects a pond.
+2. Farmer speaks in Telugu where configured.
+3. Speech-to-text converts the voice to text.
+4. Application identifies possible field values.
+5. Suggested values are displayed.
+6. Farmer reviews them.
+7. Farmer confirms them.
+8. Confirmed records are saved.
+
+Manual entry must also be available.
+
+Do not save uncertain voice-extracted information without farmer confirmation.
+
+## FEATURE 7 — Weather information and alerts
+
+Display:
+- Temperature.
+- Rainfall.
+- Wind.
+- Cloud cover.
+- Forecasts.
+- Relevant alerts.
+
+Use a configured weather service to retrieve local weather.
+
+Show relevant possible pond-related risks.
+
+Clearly distinguish weather forecasts from actual pond-water measurements.
+
+If the weather API is not configured, show clearly labelled Demo Data rather than claiming live weather.
+
+## FEATURE 8 — Telugu and English AI voice assistant
+
+Integrate an easy-to-access assistant into AquaFarm AI.
+
+Support:
+- Telugu text questions.
+- English text questions.
+- Telugu voice questions where configured.
+- English voice questions where configured.
+- Spoken responses where text-to-speech is configured.
+- Explanation of uploaded reports.
+- Explanation of technical terms.
+- Daily activity voice entry.
+- Follow-up questions.
+- Expert-contact assistance.
+
+### Context handling
+
+The assistant must:
+- Retain the current farmer context.
+- Retain the selected pond context.
+- Use the correct fish or shrimp knowledge and validation information.
+- Respond in the selected language by default.
+- Ask for clarification when information is missing.
+- Avoid unsupported technical answers.
+
+Do not build a separate third-party-branded chatbot interface.
+
+The assistant must look and feel like a native AquaFarm AI service.
+
+If voice services are unavailable, provide a working text-based alternative and clearly indicate that voice configuration is pending.
+
+## FEATURE 9 — Human expert assistance
+
+Create a directory for:
+- Aquaculture experts.
+- Fisheries officers.
+- Water-testing laboratories.
+- Relevant fisheries support contacts.
+
+Display:
+- Name.
+- Specialization.
+- Contact number.
+- Address.
+- Verification status.
+
+Provide calling and report-sharing options where valid and supported.
+
+Escalate:
+- Sudden mortality.
+- Severe or potentially dangerous conditions.
+- Incomplete information.
+- Low-confidence or uncertain AI interpretation.
+- Treatment requiring professional judgement.
+
+Never claim that an expert reviewed a report unless it actually happened.
+
+## FEATURE 10 — Market price information
+
+Display:
+- Species.
+- Size and grade.
+- Market name.
+- Price per kilogram.
+- Source.
+- Last updated date.
+
+Use reliable configured sources or clearly labelled demo information.
+
+Allow farmers to compare available prices.
+
+Never fabricate live prices or display stale prices as current.
+
+Historical trends should only be displayed when reliable historical data exists.
+
+## FEATURE 11 — Pond comparison
+
+Allow farmers to select multiple ponds and compare:
+- Water-quality reports.
+- Feeding activity.
+- Mortality records.
+- Historical trends.
+
+Use saved records.
+
+Show simple charts and understandable differences.
+
+Do not create invented trends or misleading comparisons.
+
+## FEATURE 12 — Government fisheries information
+
+Display:
+- Relevant government fisheries schemes.
+- Simple explanations.
+- Eligibility information.
+- Official application links.
+- Source.
+- Last updated date.
+
+Admin should be able to add and update scheme information.
+
+Use verified official information only.
+
+Never invent schemes, eligibility details or links.
+
+## FEATURE 13 — Pond activity calendar
+
+Display:
+- Water-testing dates.
+- Daily activity records.
+- Follow-up reminders.
+- Growth measurement dates.
+- Important pond tasks.
+
+Allow farmers to understand upcoming and completed activities easily.
+
+## FEATURE 14 — Reports and history
+
+Display:
+- Previous water-testing reports.
+- Previous AI analyses.
+- Daily pond activity history.
+- Historical pond information.
+- Important alerts.
+- Saved records.
+
+Allow the farmer to:
+- Select a pond.
+- Select a date.
+- View saved information.
+- Compare reports.
+- Download PDF reports where supported.
+
+---
+
+# 7. ADMIN DASHBOARD
+
+Create a separate protected Admin dashboard.
+
+Admin functions:
+
+1. Farmer account management.
+2. Laboratory management.
+3. Add, edit and verify laboratory listings.
+4. Expert management.
+5. Update expert contact information and verification status.
+6. Approved water-quality reference management.
+7. Maintain separate fish and shrimp references.
+8. Market-price source management.
+9. Government fisheries scheme management.
+10. System activity review.
+11. Farmer-reported AI error review.
+
+Admin reference information must include appropriate source and approval information.
+
+Admin changes should appear in the relevant farmer-facing features.
+
+Do not allow ordinary farmers to access Admin functions.
+
+Do not allow public Admin self-registration.
+
+Do not create separate lab or expert login portals.
+
+---
+
+# 8. TECHNOLOGY AND INTEGRATION APPROACH
+
+Use the current project's supported framework and build environment.
+
+Preferred architecture from the project blueprint:
+
+**Frontend**
+- React.
+- Tailwind CSS.
+- React Router.
+- Recharts only where useful.
+
+**Backend**
+- Node.js.
+- Express.js.
+- REST APIs.
+
+**Database**
+- MongoDB.
+- Mongoose.
+- MongoDB Atlas.
+
+**AI**
+- Gemini API.
+
+**Report processing**
+- Gemini Vision.
+- OCR where required.
+- PDF parsing.
+
+**External services**
+- Google Maps Places API.
+- OpenWeather API.
+- Telugu-compatible Speech-to-Text.
+- Telugu Text-to-Speech.
+
+**Storage**
+- Cloudinary or suitable object storage.
+
+**Deployment direction**
+- Vercel frontend.
+- Render backend.
+- MongoDB Atlas database.
+
+Use existing project structure and dependencies wherever possible.
+
+Do not unnecessarily replace working code or create a completely separate implementation.
+
+### Backend integration
+
+If an existing backend or API endpoint is available:
+- Inspect it before integrating.
+- Reuse existing routes and models where appropriate.
+- Do not assume the database is connected.
+- Test actual API read and write operations.
+- Verify authentication and role permissions.
+
+If the current project cannot access an existing backend:
+- Create a clean API/service abstraction.
+- Provide a functional prototype using clearly labelled local demo data.
+- Keep the architecture ready for backend connection.
+- Do not claim that the existing database or backend is connected.
+
+### Secrets and security
+
+- Keep API keys in secure environment variables.
+- Do not expose server-side API keys in frontend code.
+- Do not put secrets into public GitHub repositories.
+- Validate user inputs on the backend.
+- Protect private farmer records.
+- Ensure farmers cannot access other farmers' data.
+- Enforce Admin permissions on backend APIs.
+
+### Low-network handling
+
+Where practical:
+- Show clear loading and connection messages.
+- Avoid losing unsaved form information.
+- Allow drafts to be retained locally where supported.
+- Clearly indicate when a record is saved locally but not synchronized with the server.
+- Never claim an offline draft has been saved to the live database.
+
+---
+
+# 9. PROTOTYPE REQUIREMENTS
+
+This is a hackathon prototype, but it must behave like a coherent application.
+
+Do not create disconnected mock screens.
+
+For every feature:
+- Provide working navigation.
+- Provide a meaningful interaction.
+- Provide appropriate form validation.
+- Provide success and failure states.
+- Provide empty states.
+- Show relevant information.
+- Keep data associated with the correct farmer and pond.
+
+Where real integrations are unavailable:
+- Use realistic demonstration data.
+- Label it clearly as Demo Data.
+- Do not claim it is live.
+- Keep demo information separate from live information.
+- Use local persistence if supported.
+- Maintain clean API/service layers for future integration.
+
+Never fake:
+- Database connectivity.
+- Gemini API connectivity.
+- Weather API connectivity.
+- Maps/Places results.
+- Document extraction.
+- Expert review.
+- Market prices.
+- Government scheme verification.
+- Voice functionality.
+
+---
+
+# 10. COMPLETE FARMER DEMONSTRATION JOURNEY
+
+The following journey must work smoothly.
+
+1. Farmer opens AquaFarm AI.
+2. Farmer selects Telugu or English.
+3. Farmer enters demo access or logs in.
+4. Farmer views the dashboard.
+5. Farmer creates or selects a pond.
+6. Farmer selects Fish or Shrimp.
+7. Farmer enters pond details.
+8. Farmer opens Nearby Laboratories.
+9. Farmer uploads a sample water report.
+10. Farmer reviews extracted measurements.
+11. Farmer corrects and confirms the values.
+12. Farmer views the species-specific AI analysis.
+13. Farmer asks the assistant a follow-up question.
+14. Farmer records daily pond activities.
+15. Farmer checks weather information.
+16. Farmer views expert support.
+17. Farmer checks market prices.
+18. Farmer compares ponds.
+19. Farmer views government fisheries information.
+20. Farmer opens the calendar.
+21. Farmer views reports and history.
+
+Make the workflow suitable for a live hackathon demonstration.
+
+The complete journey should also be testable in English.
+
+---
+
+# 11. FINAL BUILD INSTRUCTION
+
+Build the actual application now.
+
+Do not stop after creating a plan, landing page or a static dashboard.
+
+Follow this implementation priority:
+
+1. Public-service portal layout and branding.
+2. Complete Telugu and English language system.
+3. Mobile-friendly farmer UI.
+4. Registration and role-based navigation.
+5. Farmer dashboard.
+6. Pond management.
+7. Laboratory directory.
+8. Water-report upload and confirmation.
+9. Fish/shrimp-specific AI analysis.
+10. Daily pond activity records.
+11. Voice assistant.
+12. Weather.
+13. Expert assistance.
+14. Market information.
+15. Pond comparison.
+16. Government schemes.
+17. Calendar and history.
+18. Admin dashboard.
+19. End-to-end testing.
+
+Run available build checks.
+
+Fix errors in the application.
+
+Do not claim functionality is complete unless it works.
+
+**FINAL PRODUCT EXPECTATION: AquaFarm AI must look like a modern, friendly, independent public-service-style portal that farmers across Andhra Pradesh can easily understand and use in Telugu or English.**

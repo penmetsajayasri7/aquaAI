@@ -1,0 +1,1245 @@
+# AQUAFARM AI — FINAL MASTER APPLICATION MODIFICATION, COMPLETE TELUGU LOCALIZATION, LOGO INTEGRATION, BACKEND INTEGRATION AND QUALITY ASSURANCE
+
+## 1. ROLE AND PRIMARY OBJECTIVE
+
+Act as a senior full-stack engineer, application architect, Telugu localization specialist, aquaculture domain specialist, public-service portal UX designer, backend security engineer and software testing engineer.
+
+You are working on my **existing AquaFarm AI – Intelligent Aquaculture Decision-Support Platform** project.
+
+Your task is to inspect, modify, integrate, correct and test the existing application. Do not create a new application or replace the existing project.
+
+The final application must be a simple, professional, farmer-friendly, mobile-responsive aquaculture service portal for fish and shrimp farmers, particularly in Andhra Pradesh.
+
+**The most important requirement is complete Telugu and English localization.** When a farmer selects Telugu, every application-generated word, sentence, label, instruction, message and interface element must change to natural, understandable Andhra Pradesh Telugu. Do not leave partially translated screens.
+
+The other major requirements are exact logo integration, homepage redesign, removal of hackathon demonstration content, accurate location-based services, simplified water reports, secure authentication and verification of existing integrations.
+
+## 2. NON-NEGOTIABLE DEVELOPMENT RULES
+
+1. Inspect the existing frontend, backend, components, routes, database models, authentication, translations and integrations before changing anything.
+2. Preserve the existing architecture and working functionality.
+3. Do not rebuild the project from scratch.
+4. Do not create a separate demonstration application.
+5. Do not delete useful backend routes, database models or working features.
+6. Do not unnecessarily rewrite working code.
+7. Make actual code changes, not recommendations alone.
+8. Test changes wherever the environment permits.
+9. Never claim an integration works unless it has actually been tested.
+10. Never invent laboratory information, market prices, weather values, government links, scientific reference ranges or farmer records.
+11. Preserve the existing fish/shrimp-specific validation and AI safety architecture.
+12. Keep API keys and sensitive configuration on the backend.
+13. If a feature requires unavailable credentials, implement what can be implemented safely and report the remaining configuration requirement.
+14. Keep the application independent in branding. Do not imply government ownership, certification or endorsement.
+15. Do not sacrifice functionality or scientific accuracy to make the interface look complete.
+
+Priority order:
+
+1. Complete Telugu localization.
+2. Data accuracy and AI safety.
+3. Working farmer workflows.
+4. Exact logo integration and homepage redesign.
+5. Secure authentication and Admin authorization.
+6. Accurate location, laboratory and weather services.
+7. Responsive, accessible design.
+8. Testing and truthful implementation reporting.
+
+---
+
+# 3. EXACT AQUAFARM AI LOGO INTEGRATION
+
+I have uploaded the correct AquaFarm AI logo image into this project.
+
+**Use the exact uploaded fish-and-shrimp logo as the official application logo.**
+
+Requirements:
+
+- Replace the existing logo and logo placeholders with the supplied image.
+- Do not generate another logo.
+- Do not redraw, reinterpret, recolour or redesign it.
+- Do not replace the fish or shrimp artwork.
+- Preserve the original proportions and aspect ratio.
+- Do not stretch, crop or distort the image.
+- Ensure the logo is clear and appropriately sized on desktop and Android mobile.
+- Use a suitable transparent or neutral background treatment without changing the logo artwork.
+- Use the supplied logo consistently in the application header and other appropriate branding locations.
+- Use the supplied asset itself rather than an approximate online image.
+
+If the image is not accessible to the application build, report the exact issue. Do not silently substitute a placeholder.
+
+---
+
+# 4. COMPLETE APPLICATION DESIGN
+
+The application must look like a modern, simple citizen-facing public-service portal.
+
+It must not look like a futuristic AI SaaS dashboard.
+
+## Visual design
+
+Use:
+
+- White or light backgrounds.
+- Deep blue/navy as the primary colour.
+- Natural green accents.
+- Neutral grey secondary information.
+- Readable fonts.
+- Simple borders.
+- Minimal shadows.
+- Clear spacing.
+- Familiar icons with text labels.
+- Consistent buttons and form layouts.
+- Clear alerts and status indicators.
+- Responsive navigation.
+- Simple footer and accessible help.
+
+Remove unnecessary:
+
+- Neon colours.
+- Glowing effects.
+- Glassmorphism.
+- Floating orbs.
+- Abstract AI artwork.
+- Excessive gradients.
+- Animated backgrounds.
+- Futuristic illustrations.
+- Excessive charts.
+- Unnecessary promotional sections.
+- Decorative AI sparkles.
+
+Do not display government emblems, national emblems, official seals or unauthorized department logos. Do not claim that AquaFarm AI is officially operated, approved or endorsed by a government department.
+
+Remove unnecessary builder branding, third-party builder badges, watermarks and "Built with..." or "Built by..." credits from the application interface. Keep the AI assistant as a native AquaFarm AI feature.
+
+Keep sample-data labels wherever sample information is displayed.
+
+---
+
+# 5. HOMEPAGE REDESIGN
+
+Redesign the existing homepage without rebuilding the rest of the application.
+
+The homepage must immediately help a farmer understand the available services and how to use them.
+
+## 5.1 Header
+
+Display:
+
+- Supplied AquaFarm AI logo.
+- AquaFarm AI name.
+- Telugu language button.
+- English language button.
+- Farmer profile access.
+- Sign-in or sign-out according to authentication status.
+
+## 5.2 Welcome section
+
+English:
+
+"Welcome to AquaFarm AI"
+
+"Manage your ponds, understand water quality and get useful aquaculture information in one place."
+
+Telugu:
+
+"ఆక్వాఫార్మ్ ఏఐకి స్వాగతం"
+
+"మీ చెరువులను నిర్వహించండి, నీటి నాణ్యతను తెలుసుకోండి, చేపలు మరియు రొయ్యల సాగుకు అవసరమైన సమాచారాన్ని ఒకే చోట పొందండి."
+
+Keep the welcome section short and simple.
+
+## 5.3 Remove old homepage demonstration content
+
+Completely remove:
+
+- Quick Hackathon Demonstration.
+- Explore the Complete Farmer Journey.
+- Hackathon walkthroughs.
+- Pre-filled demonstration journeys.
+- Fake farmer profiles.
+- Demo-only homepage sections.
+- Unnecessary promotional sections.
+
+Do not replace them with similar promotional content.
+
+## 5.4 Quick Services
+
+Display these 12 services as simple service tiles:
+
+1. My Ponds.
+2. Water Reports.
+3. Daily Pond Records.
+4. Nearby Laboratories.
+5. Weather Information.
+6. AI Assistance.
+7. Expert Support.
+8. Market Information.
+9. Pond Comparison.
+10. Government Fisheries Schemes.
+11. Calendar.
+12. Reports and History.
+
+Each tile must have:
+
+- A familiar icon.
+- A clearly visible service name.
+- A short explanation.
+- A working navigation action to the correct existing feature.
+
+Do not display icons without labels.
+
+## 5.5 How to use these services
+
+Immediately below Quick Services, explain when and how to use all 12 services.
+
+| Service | When to use | How to use |
+|---|---|---|
+| My Ponds | When managing a pond | Add pond details and select the pond |
+| Water Reports | When receiving a laboratory report | Select a pond, upload the report and confirm its values |
+| Daily Pond Records | When recording daily farming activity | Enter feeding, mortality and other observations |
+| Nearby Laboratories | When water testing is required | Select a location, find a laboratory and contact it |
+| Weather Information | When checking local weather | Select a location or use current location |
+| AI Assistance | When understanding reports or farming information | Select a pond and ask a question |
+| Expert Support | When professional assistance is needed | Find and contact an appropriate expert |
+| Market Information | When checking selling prices | Select species and market |
+| Pond Comparison | When comparing ponds | Select ponds and review saved records |
+| Government Schemes | When checking fisheries support | Read scheme information and open the official link |
+| Calendar | When checking pond activities | View testing dates and reminders |
+| Reports and History | When reviewing earlier information | Select a pond and view saved records |
+
+Translate the entire table into natural Telugu when Telugu is selected.
+
+On desktop, use a readable table or equivalent layout. On mobile, use stacked service explanations. Do not create horizontal scrolling.
+
+---
+
+# 6. COMPLETE TELUGU AND ENGLISH LOCALIZATION — HIGHEST PRIORITY
+
+The existing Telugu translation is incomplete. Audit and correct the entire application.
+
+**Do not translate only the homepage. Do not translate only headings and buttons. Every application-generated interface element must be localized.**
+
+## 6.1 Global language behaviour
+
+Provide two language options:
+
+- తెలుగు
+- English
+
+When Telugu is selected, the complete application must display Telugu.
+
+When English is selected, the complete application must display English.
+
+The selected language must remain consistent while navigating between pages and after refreshing the application, using the existing suitable persistence mechanism.
+
+Use one centralized translation system and one global language state. All components must use the same translation source.
+
+Do not create separate inconsistent translation systems for different pages.
+
+## 6.2 Translate every visible interface element
+
+Audit every existing screen and translate all application-generated content, including:
+
+### Navigation and common interface
+- Header.
+- Footer.
+- Desktop navigation.
+- Mobile navigation.
+- Breadcrumbs.
+- Menus.
+- Profile options.
+- Buttons.
+- Links.
+- Tooltips.
+- Tabs.
+- Page titles.
+- Section headings.
+- Status labels.
+- Confirmation dialogs.
+
+### Farmer services
+- Dashboard.
+- My Ponds.
+- Pond creation and editing.
+- Water Reports.
+- Water Quality Analysis.
+- Daily Pond Records.
+- Nearby Laboratories.
+- Weather Information.
+- AI Assistance.
+- Expert Support.
+- Market Information.
+- Pond Comparison.
+- Government Fisheries Schemes.
+- Calendar.
+- Reports and History.
+- Farmer Profile.
+
+### All form and dynamic content
+- Form labels.
+- Input placeholders.
+- Dropdown options.
+- Checkbox labels.
+- Radio-button labels.
+- Validation messages.
+- Error messages.
+- Success messages.
+- Warning messages.
+- Notifications.
+- Alerts.
+- Modals.
+- Confirmation messages.
+- Loading messages.
+- Empty-state messages.
+- Search messages.
+- File-upload instructions.
+- File-validation messages.
+- Date and time labels.
+- Chart titles.
+- Chart axes.
+- Chart legends.
+- Table headings.
+- Help instructions.
+- Dynamic AI-generated interface explanations.
+
+### Admin
+- Admin login.
+- Admin navigation.
+- Admin Dashboard.
+- Farmer account management.
+- Laboratory management.
+- Expert management.
+- Reference-data management.
+- Market-source management.
+- Government scheme management.
+- System activity.
+- AI error reports.
+- Admin forms and all their validation messages.
+
+**Do not leave any unnecessary English application label in a Telugu screen.**
+
+## 6.3 Species, varieties and technical terminology
+
+Create a centralized species and variety translation dictionary.
+
+Examples:
+
+- Vannamei → వెనామీ.
+- Rohu → రోహు.
+
+Apply the same approach to all supported fish species, shrimp species, varieties and breeds.
+
+When Telugu is selected:
+
+- Display the farmer-friendly Telugu name as the primary name.
+- Scientific Latin names may appear as secondary technical information.
+- Preserve accurate technical names and units.
+
+Provide understandable Telugu explanations for:
+
+- pH.
+- Dissolved oxygen.
+- Ammonia.
+- Nitrite.
+- Alkalinity.
+- Salinity.
+- Temperature.
+
+Do not translate scientific names inaccurately.
+
+## 6.4 Telugu language quality
+
+Use natural, simple Andhra Pradesh Telugu suitable for ordinary fish and shrimp farmers.
+
+Examples:
+
+- Water Report → నీటి పరీక్ష నివేదిక.
+- My Ponds → నా చెరువులు.
+- Daily Pond Records → రోజువారీ చెరువు వివరాలు.
+- Nearby Laboratories → సమీప నీటి పరీక్ష ప్రయోగశాలలు.
+- Weather Information → వాతావరణ సమాచారం.
+- Expert Support → నిపుణుల సహాయం.
+- Upload Report → నివేదికను అప్‌లోడ్ చేయండి.
+- Save → భద్రపరచండి.
+- Cancel → రద్దు చేయండి.
+- Confirm → నిర్ధారించండి.
+- Select Pond → చెరువును ఎంచుకోండి.
+
+Do not use awkward literal machine translations. Keep Telugu wording short and understandable.
+
+## 6.5 AI responses and voice language
+
+When Telugu is selected:
+
+- AI responses must be in natural Telugu.
+- AI summaries must be in Telugu.
+- AI risks and next steps must be in Telugu.
+- Clarification questions must be in Telugu.
+- Error and fallback messages must be in Telugu.
+- Voice output must use Telugu where configured.
+- Speech input must support Telugu where configured.
+
+When English is selected, use English.
+
+The AI must follow the selected language even in follow-up questions.
+
+## 6.6 Important exceptions
+
+Do not translate or modify:
+
+- Original uploaded laboratory report content.
+- Original uploaded documents.
+- Scientific Latin names where preservation is necessary.
+- Measurement units and technical symbols.
+- API response data where the original value must be preserved.
+- Official organization names where translation could cause ambiguity.
+- Official destination URLs.
+
+Translate the application labels and explanations surrounding this information.
+
+## 6.7 Localization implementation and verification
+
+Inspect all components for hardcoded text.
+
+Move application interface text into the centralized translation system.
+
+Check for missing translation keys and provide complete Telugu and English values.
+
+Do not use English fallback text on Telugu screens for ordinary interface labels.
+
+Test both languages across every major feature, including:
+
+1. Navigation.
+2. Forms.
+3. Dropdowns.
+4. Validation.
+5. Errors.
+6. Notifications.
+7. AI responses.
+8. Empty states.
+9. Loading states.
+10. Admin screens.
+11. Charts and tables.
+12. Mobile layouts.
+13. Page refresh.
+14. Navigation between services.
+
+Check Telugu font rendering, text wrapping, button widths, overlapping content and mobile readability.
+
+**Do not report complete bilingual support until all application-generated interface content has been checked.**
+
+---
+
+# 7. LOCATION SELECTION
+
+Improve the location-selection system.
+
+Provide:
+
+### Manual selection
+1. State.
+2. District.
+3. Town, city, mandal or locality, depending on available data.
+
+### Use My Location
+- Request location permission.
+- Obtain latitude and longitude.
+- Resolve available location details.
+- Display the detected location.
+- Allow the farmer to confirm or change it.
+- Handle denied permission and unavailable location services.
+- Keep manual selection available at all times.
+
+Support Indian states and Union Territories where location data is available.
+
+Andhra Pradesh must be readily available.
+
+## Andhra Pradesh district data
+
+Verify the current district list through an official Andhra Pradesh Government source.
+
+- Include all currently recognized districts.
+- Use correct names.
+- Avoid outdated entries.
+- Avoid duplicates.
+- Provide Telugu and English names.
+- Update the district list dynamically.
+- Centralize the location data.
+- Record the official source and verification date.
+
+Do not invent districts.
+
+For other states, display relevant district and locality options where supported. Provide manual search or entry when a complete locality database is unavailable.
+
+Do not claim complete locality coverage unless verified.
+
+---
+
+# 8. NEARBY LABORATORIES
+
+Correct the location-based laboratory workflow.
+
+Farmer workflow:
+
+1. Select or enter location.
+2. Select state.
+3. Select district.
+4. Select town or locality where supported.
+5. Optionally use current location.
+6. View relevant laboratories.
+
+Display only supported information:
+
+- Laboratory name.
+- State.
+- District.
+- Town or locality.
+- Full address.
+- Phone number.
+- Water-testing services.
+- On-site testing information where verified.
+- Distance where coordinates are available.
+- Verification status.
+
+Provide a direct call action when a valid phone number exists.
+
+Do not invent laboratory names, phone numbers, addresses, services, coordinates or verification status.
+
+Correct existing district and locality associations only where reliable evidence is available.
+
+Clearly label sample laboratories as sample data. Do not present them as verified real laboratories.
+
+Admin must be able to add, edit and verify laboratory records, including their location, address, phone, services and coordinates.
+
+Do not introduce laboratory booking or a separate laboratory login system.
+
+---
+
+# 9. WEATHER INFORMATION
+
+Implement or correct actual location-based weather integration.
+
+Use the selected locality's coordinates or the farmer's actual current coordinates.
+
+Do not use one fixed city coordinate for every locality.
+
+Display available provider data:
+
+- Current temperature.
+- Feels-like temperature.
+- Rainfall or precipitation.
+- Wind speed.
+- Wind direction.
+- Humidity.
+- Cloud cover.
+- Weather condition.
+- Forecast.
+- Relevant weather alerts.
+
+Requirements:
+
+- Use actual coordinates.
+- Use the actual weather provider response.
+- Display source and last-updated time.
+- Distinguish current conditions from forecasts.
+- Use suitable coordinate-based caching.
+- Avoid reusing one city-level cached response for every locality.
+- Handle provider failures clearly.
+- Never fabricate weather values.
+
+Different coordinates may legitimately return identical weather values. Do not artificially change them.
+
+If the provider is not configured, show a clear message that live weather is unavailable until configuration is completed.
+
+Weather forecasts must never be represented as pond-water measurements.
+
+Provide simple weather-related pond-risk explanations only when supported. Do not claim to know actual pond conditions from weather alone.
+
+---
+
+# 10. GOVERNMENT FISHERIES SCHEMES
+
+Inspect all existing scheme information and links.
+
+Prefer relevant official sources:
+
+- Andhra Pradesh Fisheries Department.
+- Government of Andhra Pradesh.
+- National Fisheries Development Board.
+- Department of Fisheries, Government of India.
+- Other relevant official fisheries authorities.
+
+For each scheme:
+
+1. Verify the scheme name.
+2. Identify the responsible authority.
+3. Verify the official domain.
+4. Locate the actual scheme or application page.
+5. Prefer direct scheme pages over generic homepages.
+6. Check that the destination is accessible.
+7. Confirm that the page matches the displayed scheme.
+8. Make the link clickable.
+9. Record the source and last-checked date.
+
+Do not invent URLs or use unrelated third-party blogs.
+
+If a direct official page cannot be verified, mark the link as requiring verification rather than inventing a destination.
+
+Display verified information such as scheme name, simple explanation, eligibility, application details, official source and update date.
+
+Translate descriptions and interface labels into Telugu while preserving official URLs.
+
+---
+
+# 11. WATER REPORTS — SIMPLIFY THE INTERFACE
+
+Simplify the Water Reports page without removing its functionality or safety checks.
+
+Keep these main sections:
+
+1. Select Pond.
+2. Upload Water Report.
+3. Enter Measurements Manually, if needed.
+4. Review and Confirm Measurements.
+5. View Saved Reports.
+
+Remove repeated instructions, unnecessary subheadings, redundant panels and excessive technical text.
+
+Support:
+
+- PDF.
+- JPG.
+- JPEG.
+- PNG.
+
+Test file selection, validation, preview where supported, actual extraction, units, testing date, missing values, unreadable values, farmer correction and confirmation.
+
+Do not invent missing values.
+
+Do not describe hardcoded sample values as extracted results.
+
+Do not save unconfirmed extracted values as farmer-confirmed measurements.
+
+Ensure every section, instruction and error message is translated into Telugu when Telugu is selected.
+
+---
+
+# 12. WATER QUALITY ANALYSIS
+
+Simplify the Analysis page to these main sections:
+
+1. Overall Result.
+2. Water Measurements.
+3. Possible Risks.
+4. Suggested Next Steps.
+5. Contact an Expert, when required.
+
+Display relevant measurements:
+
+- pH.
+- Dissolved oxygen.
+- Ammonia.
+- Nitrite.
+- Alkalinity.
+- Salinity.
+- Temperature.
+
+Show values, units and understandable explanations.
+
+Do not remove important safety information.
+
+Translate every analysis heading, explanation, status and dynamically generated message into the selected language.
+
+---
+
+# 13. AQUACULTURE AI — FISH AND SHRIMP SAFETY
+
+Preserve the existing AI provider and backend architecture where functional.
+
+Do not train two separate large language models from scratch.
+
+Use one language model with separate fish and shrimp reference systems and backend validation.
+
+Required workflow:
+
+1. Farmer selects a pond.
+2. Backend identifies the saved species and farming stage.
+3. Backend retrieves the latest confirmed water report.
+4. Backend selects the correct species-specific approved reference information.
+5. Backend validates values and units.
+6. Backend sends validated information and relevant context to the AI.
+7. AI explains the results in the selected language.
+8. Facts, possible explanations, risks and suggestions are separated.
+9. Missing information triggers clarification.
+10. Serious or uncertain cases trigger expert assistance.
+11. Analysis is saved to the correct pond history where supported.
+
+## Fish and shrimp separation
+
+- Never mix fish and shrimp references.
+- Use the saved pond species to select references.
+- Changing ponds must change the analysis context.
+- Missing species or farming-stage information must trigger clarification.
+- Do not invent reference ranges.
+- Keep scientific reference sources identifiable.
+
+## AI safety rules
+
+The AI must:
+
+- Use validated measurements and supplied reference information for scientific comparisons.
+- Never invent measurements or scientific ranges.
+- Validate units.
+- Distinguish measured facts from possible explanations.
+- Distinguish possible risks from confirmed diagnoses.
+- Never claim a confirmed cause without sufficient evidence.
+- Never provide unsupported chemical, pesticide, antibiotic or medication dosages.
+- Never override backend safety rules.
+- Never present an old report as a current measurement.
+- Never treat weather forecasts as pond measurements.
+- Ask for missing information.
+- Recommend qualified expert assistance for serious or uncertain situations.
+- Follow the selected Telugu or English language.
+
+If reliable reference information is unavailable, say that a reliable comparison cannot be made.
+
+Never claim an expert reviewed a case unless that review actually occurred.
+
+---
+
+# 14. DAILY POND RECORDS
+
+Preserve and test all nine fields:
+
+1. Feed quantity.
+2. Feeding frequency.
+3. Feeding response.
+4. Mortality count.
+5. Water appearance.
+6. Average body weight.
+7. Aerator operating hours.
+8. Water exchange.
+9. Additional observations.
+
+Verify manual entry, Telugu and English voice entry where configured, speech-to-text, extraction, farmer review, confirmation, backend validation, correct pond association and saved history.
+
+Do not silently save uncertain voice-extracted information without farmer confirmation.
+
+Translate every field, instruction, dropdown, error and confirmation message.
+
+---
+
+# 15. AI ASSISTANT AND VOICE
+
+Verify the existing assistant as a native AquaFarm AI feature.
+
+Test:
+
+- Telugu text questions.
+- English text questions.
+- Follow-up questions.
+- Selected language.
+- Selected farmer and pond context.
+- Clarification when information is missing.
+- Safe responses to uncertain technical questions.
+- Telugu voice input and output where configured.
+- English voice input and output where configured.
+
+If voice services are unavailable, preserve text-based interaction and show an honest translated availability message.
+
+Do not display broken microphone or speaker controls as functional.
+
+---
+
+# 16. EXPERT SUPPORT
+
+Verify expert names, specializations, contact information, locations and verification status.
+
+Support direct calling and report sharing where implemented.
+
+Do not invent experts or contact details.
+
+Do not show false expert-reviewed status.
+
+Escalate serious or uncertain situations appropriately and explain the need for professional assistance in the selected language.
+
+---
+
+# 17. MARKET INFORMATION
+
+Verify:
+
+- Species.
+- Size and grade.
+- Market.
+- Price per kilogram.
+- Source.
+- Last-updated date.
+
+Do not show invented prices as live prices.
+
+Clearly label sample or demonstration prices. Do not imply old prices are current.
+
+Translate the complete interface into Telugu when selected.
+
+---
+
+# 18. POND COMPARISON
+
+Verify multiple-pond selection and comparison of:
+
+- Water quality.
+- Feeding.
+- Mortality.
+- Historical trends.
+
+Use actual saved records or clearly labelled sample data.
+
+Ensure that one farmer cannot access another farmer's records.
+
+---
+
+# 19. CALENDAR, REPORTS AND HISTORY
+
+Verify:
+
+- Testing dates.
+- Daily activity records.
+- Follow-up reminders.
+- Growth measurements.
+- Previous water reports.
+- Previous AI analyses.
+- Pond history.
+- Downloadable PDF reports where supported.
+
+Ensure all records belong to the correct farmer and pond.
+
+Translate the complete calendar, report and history interface into Telugu.
+
+---
+
+# 20. FARMER REGISTRATION AND AUTHENTICATION
+
+Remove the public-facing demonstration experience:
+
+- Demo login shortcuts.
+- Pre-filled farmer names.
+- Fake farmer profiles.
+- Automatically logged-in demo accounts.
+- Fake pond records.
+- Fake farmer activity.
+- Fake AI analysis presented as real.
+- Hackathon walkthroughs.
+
+Do not delete genuine farmer data or working backend functions.
+
+Provide actual farmer registration, sign-in, sign-out and profile management.
+
+Farmers must enter their own details.
+
+Use secure backend authentication. Protect farmer records and enforce role-based permissions.
+
+Disable public Admin registration.
+
+Do not rely only on hiding Admin buttons in the frontend. Enforce permissions on backend APIs.
+
+Do not expose secrets in frontend code.
+
+If the backend or database is unavailable, clearly explain that registration or login cannot currently be completed. Never pretend an account was created.
+
+Developer testing utilities may remain separate from the farmer-facing interface. Do not reintroduce public demo access.
+
+---
+
+# 21. ADMIN DASHBOARD AND AUTHORIZATION
+
+Preserve and verify these Admin capabilities:
+
+1. Farmer account management.
+2. Laboratory management.
+3. Laboratory verification.
+4. Expert management.
+5. Expert verification.
+6. Approved water-quality reference management.
+7. Separate fish reference data.
+8. Separate shrimp reference data.
+9. Market-price source management.
+10. Government scheme management.
+11. System activity review.
+12. Farmer-reported AI error review.
+
+Verify:
+
+- Farmers cannot access Admin pages or APIs.
+- Public Admin registration is disabled.
+- Backend authorization is enforced.
+- Admin updates are validated and persisted.
+- Admin changes appear in the relevant farmer-facing services.
+- Farmer records remain private.
+
+Translate the entire Admin interface into Telugu and English.
+
+---
+
+# 22. DATABASE AND API INTEGRATION AUDIT
+
+Inspect actual project configuration. Do not assume that a component works because it exists.
+
+Classify features as:
+
+1. Fully implemented and tested with live service/data.
+2. Working in local prototype/demo mode.
+3. Implemented but not connected to a real service.
+4. Awaiting credentials or configuration.
+5. Not implemented or not working.
+
+## MongoDB
+
+Verify connection, reads, writes, farmer records, pond records, reports, activity records, associations and farmer data isolation.
+
+If MongoDB Atlas connection fails, report the actual issue without exposing credentials.
+
+Do not claim database connectivity without successful read/write tests.
+
+## AI provider
+
+Verify actual API connectivity, server-side key storage, real requests, errors, selected-language behaviour, species-specific context and safety validation.
+
+Do not claim live AI functionality without a successful request.
+
+## Document processing
+
+Test PDF, JPG, JPEG and PNG extraction, missing values, unreadable values, incorrect units, corrections and confirmation.
+
+## Maps and Places
+
+Verify actual provider connectivity and location-based search if configured.
+
+Distinguish third-party place results from Admin-verified laboratories. Do not mark third-party results as verified laboratories.
+
+## Weather
+
+Verify live provider response, selected coordinates, update time, caching and error handling.
+
+## Voice
+
+Verify real Telugu and English speech-to-text and text-to-speech support where configured.
+
+## Security
+
+Check:
+
+- Server-side API keys.
+- No exposed secrets.
+- Protected farmer records.
+- Farmer data isolation.
+- Backend Admin authorization.
+- Input validation.
+- File-upload validation.
+- Safe API error handling.
+
+Never expose API keys, passwords or database connection strings in the final report.
+
+---
+
+# 23. RESPONSIVE DESIGN AND ACCESSIBILITY
+
+Test ordinary Android mobile screen sizes and desktop.
+
+Verify:
+
+- Logo.
+- Language buttons.
+- Navigation.
+- Homepage service tiles.
+- Service explanations.
+- Location selection.
+- Forms.
+- Telugu text wrapping.
+- Buttons.
+- Tables.
+- Charts.
+- Alerts.
+- Footer.
+- No horizontal overflow.
+- No overlapping text.
+- No broken layouts.
+
+Use readable fonts, adequate contrast, accessible form labels, visible keyboard focus and sufficiently large touch targets.
+
+The interface must be usable by farmers with limited reading and digital literacy without looking childish or overly decorative.
+
+---
+
+# 24. END-TO-END TESTING
+
+Use properly configured test accounts. Do not restore public demo login.
+
+## Telugu workflow
+
+1. Open the application.
+2. Select Telugu.
+3. Register or sign in using a configured test account.
+4. Verify the complete Telugu interface.
+5. Create or select a pond.
+6. Enter pond details.
+7. Upload a sample water report.
+8. Review and confirm extracted values.
+9. View AI analysis if the live provider is configured.
+10. Add daily pond records.
+11. Ask a question in Telugu.
+12. View expert support.
+13. View reports and history.
+14. Refresh and verify Telugu language persistence.
+
+## English workflow
+
+Repeat the main workflow in English and verify that every application-generated interface element is English.
+
+## Species separation
+
+1. Select a fish pond.
+2. Verify fish references.
+3. Select a shrimp pond.
+4. Verify shrimp references.
+5. Confirm that references are not mixed.
+6. Confirm that changing ponds changes AI context.
+
+## Location and laboratories
+
+1. Select Andhra Pradesh.
+2. Select a district.
+3. Select a supported locality.
+4. Test current location.
+5. Verify location and coordinates.
+6. Search laboratories.
+7. Verify locality associations.
+8. Check sample and verification labels.
+
+## Weather
+
+1. Select a locality.
+2. Request weather.
+3. Verify coordinates and provider response.
+4. Check update time.
+5. Select another locality.
+6. Verify its coordinates are used.
+7. Confirm that no artificial values appear.
+
+## Admin
+
+1. Sign in with a configured Admin test account.
+2. Open the Admin Dashboard.
+3. Add or edit a laboratory.
+4. Update an expert record.
+5. Review reference data.
+6. Review an AI error report.
+7. Verify farmer permissions.
+8. Confirm that farmers cannot access Admin APIs.
+
+---
+
+# 25. TECHNICAL QUALITY CHECKS
+
+Inspect and fix:
+
+- Build errors.
+- TypeScript errors.
+- Broken imports.
+- Missing components.
+- Broken routes.
+- Console errors.
+- Unhandled promises.
+- Form validation.
+- Missing translation keys.
+- Inconsistent language state.
+- Telugu rendering problems.
+- Mobile layout issues.
+- Broken API calls.
+- Incorrect pond associations.
+- Database errors.
+- Authentication errors.
+- File upload errors.
+- Exposed secrets.
+- Incorrect permissions.
+
+Run the actual project commands for linting, unit tests, integration tests and production build.
+
+Do not delete working features merely to make a build pass.
+
+Do not claim a test passed unless it was actually executed.
+
+---
+
+# 26. IMPLEMENTATION ORDER
+
+Follow this order:
+
+### Phase 1 — Inspect
+- Inspect frontend and backend.
+- Identify existing features and routes.
+- Identify authentication and database status.
+- Identify integrations.
+- Identify incomplete translations.
+- Identify demo content.
+- Record the baseline build/test status.
+
+### Phase 2 — Logo and homepage
+- Integrate the supplied logo.
+- Redesign homepage.
+- Remove hackathon demonstration sections.
+- Add Quick Services.
+- Add when-to-use/how-to-use explanations.
+
+### Phase 3 — Complete Telugu localization
+- Repair centralized translation system.
+- Complete Telugu and English dictionaries.
+- Translate every interface element.
+- Translate dynamic messages.
+- Translate species and variety names.
+- Translate Admin screens.
+- Verify language persistence.
+- Test every major page in both languages.
+
+**Do not postpone or partially complete this phase. It is a primary deliverable.**
+
+### Phase 4 — Location services
+- Verify Andhra Pradesh districts.
+- Improve location selection.
+- Improve current-location handling.
+- Correct laboratory associations.
+- Improve coordinate-based weather.
+- Verify official scheme links.
+
+### Phase 5 — Reports and AI
+- Simplify Water Reports and Analysis.
+- Verify extraction and farmer confirmation.
+- Verify fish/shrimp separation.
+- Verify AI safety.
+- Verify analysis history.
+
+### Phase 6 — Authentication and Admin
+- Remove public demo access.
+- Verify registration and sign-in.
+- Verify sign-out.
+- Verify farmer data isolation.
+- Verify Admin backend authorization.
+
+### Phase 7 — Final testing
+- Test all services.
+- Test Telugu and English.
+- Test fish and shrimp.
+- Test location and weather.
+- Test laboratory search.
+- Test Admin permissions.
+- Test mobile and desktop.
+- Run build and automated tests.
+
+---
+
+# 27. FINAL IMPLEMENTATION REPORT
+
+After making actual changes, provide a truthful report using these headings.
+
+## A. Files modified
+List actual files changed and their purpose.
+
+## B. Logo and homepage
+Report logo integration, homepage redesign, Quick Services, service explanations, removal of hackathon content and responsive design.
+
+## C. Telugu and English localization
+Report:
+
+- Central translation system.
+- Telugu completeness.
+- English completeness.
+- Dynamic message translation.
+- Species and variety translation.
+- AI response language.
+- Admin translation.
+- Language persistence.
+- Mobile Telugu rendering.
+- Any remaining untranslated strings.
+
+Do not claim full localization if even important application-generated interface text remains untranslated.
+
+## D. Location and laboratories
+Report district source and verification date, state/district selection, locality coverage, current location, laboratory search, data verification and Admin management.
+
+## E. Weather
+Report provider, live connectivity, coordinate handling, caching, update time and pending configuration.
+
+## F. Government schemes
+Report the number of links checked, verified official links, direct-page availability and unverified links.
+
+## G. Water reports and AI
+Report upload formats, actual extraction, confirmation, validation, fish/shrimp separation, AI connectivity, safety tests and analysis history.
+
+## H. Authentication and Admin
+Report registration, sign-in, sign-out, farmer data isolation, demo removal, Admin authentication and backend authorization.
+
+## I. Existing service status
+Report the actual status of:
+
+1. My Ponds.
+2. Water Reports.
+3. Water Quality Analysis.
+4. Daily Pond Records.
+5. Nearby Laboratories.
+6. Weather Information.
+7. AI Assistance.
+8. Expert Support.
+9. Market Information.
+10. Pond Comparison.
+11. Government Fisheries Schemes.
+12. Calendar.
+13. Reports and History.
+14. Farmer Profile.
+15. Admin Dashboard.
+
+## J. Test results
+Report actual build, lint, unit test, integration test, mobile layout, Telugu workflow, English workflow, species separation, Admin permission and live integration results.
+
+Include actual errors where tests fail.
+
+## K. Feature classification
+Classify each relevant feature as:
+
+1. Fully implemented and tested with live service/data.
+2. Working in local prototype/demo mode.
+3. Implemented but not connected to a real service.
+4. Awaiting credentials or configuration.
+5. Not implemented or not working.
+
+## L. Remaining work
+Separate critical blockers from optional improvements.
+
+Do not claim 100% completion if something is broken, simulated, unverified or pending.
+
+---
+
+# FINAL ACCEPTANCE CRITERIA
+
+The application is acceptable only when:
+
+1. The exact supplied AquaFarm AI logo is used without alteration.
+2. The homepage is redesigned as a simple farmer-friendly service portal.
+3. Hackathon walkthrough and public demo content are removed.
+4. All 12 services are accessible from Quick Services.
+5. Every service has a clear explanation of when and how to use it.
+6. Selecting Telugu translates the entire application interface into natural Andhra Pradesh Telugu.
+7. Selecting English displays the complete English interface.
+8. Dynamic messages, forms, errors, dropdowns, notifications, AI responses and Admin screens follow the selected language.
+9. Language selection persists across navigation and refresh.
+10. Location and district data are accurate and their coverage is honestly represented.
+11. Laboratory information is not invented.
+12. Weather uses actual selected-location coordinates and provider data.
+13. Government scheme links are verified before being represented as official links.
+14. Water reports retain extraction validation and farmer confirmation.
+15. Fish and shrimp references remain separate.
+16. AI does not invent scientific information or unsupported treatment dosages.
+17. Farmer records are protected.
+18. Admin authorization is enforced by the backend.
+19. The application works responsively on Android and desktop.
+20. The final implementation report matches the actual code and tests.
+
+**FINAL INSTRUCTION: Modify the existing AquaFarm AI application. Use the uploaded logo. Make complete Telugu localization a primary requirement, not an optional improvement. Translate every application-generated interface word and message when Telugu is selected. Implement the other specified changes without breaking existing working features. Test the actual implementation and report honestly what is complete, what is working only in prototype mode, and what still needs configuration. Do not merely describe the changes—make them.**
